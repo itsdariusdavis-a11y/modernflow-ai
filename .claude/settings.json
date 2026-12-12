@@ -55,5 +55,8 @@
       "Read(./.env)",
       "Read(./.env.*)"
     ]
+  },
+  "enabledPlugins": {
+    "claude-code-setup@claude-plugins-official": true
   }
 }
